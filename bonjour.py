@@ -1,5 +1,3 @@
-bonjour.py 
-
 print("Bonjour !")
-print("je suis debutant en python")
+print("Je suis débutant en Python.")
 print("Ceci est mon premier projet GitHub.")
